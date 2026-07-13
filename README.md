@@ -8,7 +8,7 @@
 
 </div>
 
-![Dev Helper V2 界面设计预览](assets/dev-helper-desktop-v2.png)
+![Dev Helper Node.js 版本管理界面](assets/dev-helper-node-management.png)
 
 ## 一处管理常用开发环境
 
